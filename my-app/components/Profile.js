@@ -1,6 +1,6 @@
 export function Profile() {
   return (
-    <div class="Profile">
+    <div className="card">
       <h1>Matheus Vinnycius</h1>
       <img
         src="/mat.jpg"
